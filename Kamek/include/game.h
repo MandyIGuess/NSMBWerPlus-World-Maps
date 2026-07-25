@@ -62,6 +62,7 @@ inline void *GetDVDClass2() {
 }
 
 void *DVD_GetFile(void *dvdclass2, const char *arc, const char *file);
+void *DVD_GetFileSilently(void *dvdclass2, const char *arc, const char *file); // Doesn't do ArcOpen() report if res not found
 void *DVD_GetFile(void *dvdclass2, const char *arc, const char *file, u32 *length);
 
 int MakeRandomNumber(int count);
@@ -4274,5 +4275,13 @@ public:
 };
 
 extern "C" void *MapSoundPlayer(void *SoundRelatedClass, int soundID, int unk);
+
+namespace EGG {
+	class LightMgr {
+	public:
+		u8 unk[0x14];
+		void *mpLightTexMgr;
+	};
+}
 
 #endif

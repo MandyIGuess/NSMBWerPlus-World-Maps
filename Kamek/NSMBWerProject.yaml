@@ -80,9 +80,10 @@ modules:
   - processed/wm_dehardcode.yaml # General dehardcoding hacks
   - processed/wm_resource.yaml   # Override resource loading for custom files
   - processed/wm_culling.yaml    # Override actor/map culling information
-  - processed/wm_boss.yaml       # Hacks related to World Map bosses 
+  - processed/wm_boss.yaml       # Hacks related to World Map bosses
   - processed/wm_bugfixes.yaml   # World Map bugfixes of all kinds
   - processed/wm_script.yaml     # Override map sequence data
   # - processed/wm_W304.yaml       # Disables hardcoded World 3 / W304 node behavior
-  # - processed/wm_point.yaml      # Hacks related to points and nodes (commented out since the Wx1y feature is currently WIP)
+  # - processed/wm_point.yaml      # [UNFINISHED] Hacks related to points and nodes
   - processed/wm_sound.yaml      # Music and Sound related hacks
+  - processed/wm_light.yaml      # Lighting related hacks

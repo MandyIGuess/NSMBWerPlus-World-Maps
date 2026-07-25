@@ -1,0 +1,8 @@
+---
+source_files: [../src/world_maps/wm_light.cpp]
+hooks:
+  - name: SeparateLightingForSubWorlds
+    type: branch_insn
+    branch_type: b
+    src_addr_pal: 0x80927AC0
+    target_func: 'dScWMap_c::initLight(int)'

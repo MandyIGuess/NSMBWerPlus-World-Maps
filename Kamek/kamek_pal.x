@@ -1670,6 +1670,7 @@ SECTIONS {
 	DVD_StillLoading__FPv = 0x800DF5D0;
 	DVD_End__Fv = 0x8006A760;
 	DVD_GetFile__FPvPCcPCc = 0x800DF270;
+	DVD_GetFileSilently__FPvPCcPCc = 0x800DF4B0;
 	DVD_GetFile__FPvPCcPCcPUi = 0x800DF2D0;
 
 	__ct__12dDvdLoader_cFv = 0x8008F140;
@@ -2579,6 +2580,7 @@ SECTIONS {
 	mWmArcName__9dScWMap_c = 0x8042A520;
 	m_instance__9dScWMap_c = 0x8042A514;
 	m_WorldNo__9dScWMap_c = 0x8042A52D;
+	m_SceneNo__9dScWMap_c = 0x8042A52E;
 
 	returnFromWmActorCull = 0x800F2A4C;
 

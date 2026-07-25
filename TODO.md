@@ -17,7 +17,6 @@
 * Recreate some world map objects found in NSMBDS:
   * Flying red ? blocks with items
   * Star Coin Signs that block paths
-* Allow sub-areas to use unique lighting
 
 ### Feature Requests
 * Allow for per-world titlescreens via LevelInfo entries (requested by TheMarioMan)
