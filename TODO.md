@@ -12,6 +12,13 @@
 * Reimplement WM_TOWER course object with fortress-like interactions
 * NewerSMBW World Map Shops
 * Add support for standalone SRT route anims (they work with an accompanying texMask, but not by themselves?)
-* Replacement for World 6 extending pipes that is much more user-friendly(?)
+* Replacement for World 6 extending pipes that are much more user-friendly(?)
 * Add new `anime_NAME` bones that will start playing `NAME` anim (regardless of type, CHR/CLR/SRT)
+* Recreate some world map objects found in NSMBDS:
+  * Flying red ? blocks with items
+  * Star Coin Signs that block paths
+* Allow sub-areas to use unique lighting
+
+### Feature Requests
 * Allow for per-world titlescreens via LevelInfo entries (requested by TheMarioMan)
+* Add animations that start playing while standing on a specific level node (requested by B1 Gaming)
