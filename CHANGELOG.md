@@ -23,5 +23,5 @@ making the next route anim (or the course unlock) happen earlier than intended.
   * As a result, this splits the patches into multiple parts, allowing for more control over what is and isn't enabled
   * Added missing patch to remove the poison bubbles under the raft in World 5
 * Sub-areas can now use unique lighting:
-  * It first searches for WX.blight/blmap. If not found, it will then try to load WXa.blight/blmap instead.
+  * It first searches for `WX.blight/blmap`. If not found, it will then try to load `WXa.blight/blmap` instead.
   * The last char can be 'a', 'b', 'c', or 'd', depending on the current sub-area
