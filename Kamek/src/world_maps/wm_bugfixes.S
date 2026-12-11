@@ -19,3 +19,18 @@ _end:
     # The above fix "dampens" the sound, since its designed to play twice
     b PlayTorideJumpSndNoAnm
     blr
+
+.extern afterCheckFor423
+.global ToadLevelCheckFor423
+ToadLevelCheckFor423:
+    cmpwi r0, 422
+    beq _afterCheckFor423
+
+    cmpwi r0, 423
+    beq _afterCheckFor423
+
+    b afterCheckFor423
+
+_afterCheckFor423:
+    li r3, 1
+    b afterCheckFor423

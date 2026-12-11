@@ -22,3 +22,10 @@ hooks:
     branch_type: b
     src_addr_pal: 0x80928510
     target_func: 'dScWMap_c::getCourseNumFromPointName(unsigned char *)'
+
+  # Allow Sprite 423 to count towards the Toad Rescue check
+  - name: ToadLevelCheckFor423
+    type: branch_insn
+    branch_type: bl
+    src_addr_pal: 0x8092827C
+    target_func: 'ToadLevelCheckFor423'

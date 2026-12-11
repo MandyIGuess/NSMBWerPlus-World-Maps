@@ -7,7 +7,6 @@
 * Dehardcoded WM_IBARA
 * Optional ability to remove post 1-3 cutscene (Toad Rescue introduction)
 * Fix "ice" point flag not making ice particles (seems like it might need a custom effect?)
-* Allow Sprite 423 to count for Rescue Toad check
 * Dehardcode sand geysers, potentially the lava geysers too?
 
 ### New Features (Not guaranteed):

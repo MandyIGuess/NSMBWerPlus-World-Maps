@@ -2608,6 +2608,8 @@ SECTIONS {
 	setAnmChr__12daWmIsland_cFv = 0x808D3E40;
 	calcAngle__12daWmIsland_cFv = 0x808D4470;
 
+	afterCheckFor423 = 0x80928288;
+
 	.text : {
 		FILL (0)
 
