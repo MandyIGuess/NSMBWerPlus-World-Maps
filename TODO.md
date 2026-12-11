@@ -23,3 +23,9 @@
 ### Feature Requests
 * Allow for per-world titlescreens via LevelInfo entries (requested by TheMarioMan)
 * Add animations that start playing while standing on a specific level node (requested by B1 Gaming)
+
+### Meta
+* Add secondary branch based on NSMBWer+ Vanilla
+* Apply official symbols in some places(?)
+* Overhaul CHANGELOG to use sections and more advanced formatting for easier readability
+  * Rename to `FEATURES.md`(?)

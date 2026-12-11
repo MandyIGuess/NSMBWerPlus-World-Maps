@@ -1,5 +1,8 @@
 ---
-source_files: [../src/world_maps/wm_dehardcode.S, ../src/world_maps/wm_dehardcode.cpp]
+source_files:
+  - ../src/world_maps/wm_dehardcode.S
+  - ../src/world_maps/wm_dehardcode.cpp
+  - ../src/world_maps/world_select.cpp
 hooks:
   # Remove hardcoded ambush fallback points, always use Point 0
   - {name: AmbushFallback_DummyWorldBehavior, type: nop_insn, area_pal: [0x809076F8, 0x8090796C]}
@@ -16,3 +19,15 @@ hooks:
     branch_type: b
     src_addr_pal: 0x800FCA50
     target_func: 'GetLastCourse(int)'
+
+  - name: WmIsland_CreateMdl
+    type: branch_insn
+    branch_type: b
+    src_addr_pal: 0x808D3C20
+    target_func: 'daWmIsland_c::createMdl(void)'
+
+  - name: WmIsland_Execute
+    type: branch_insn
+    branch_type: b
+    src_addr_pal: 0x808D3740
+    target_func: 'daWmIsland_c::onExecute(void)'

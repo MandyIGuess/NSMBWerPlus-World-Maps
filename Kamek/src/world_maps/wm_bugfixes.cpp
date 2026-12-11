@@ -15,7 +15,7 @@ extern "C" void PlayTorideJumpSndNoAnm() {
 }
 
 // Allow Tower 2 and Castle 2 slots to have Star Coins
-// This func is ONLY use for assigning that info
+// This func is ONLY used for assigning that info
 int dScWMap_c::getCourseNumFromPointName(u8 *pointName) {
     if (*pointName != 'W') {
 		return STAGE_INVALID;

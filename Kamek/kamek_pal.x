@@ -2601,6 +2601,13 @@ SECTIONS {
 	MakeKinokoHouseName__6dWmLibFiPc = 0x800F9730;
 	GetCourseTypeFromCourseNo__6dWmLibFi = 0x800F9950;
 
+	setAnmTexPat__12daWmIsland_cFv = 0x808D3AB0;
+	setAnmClr__12daWmIsland_cFv = 0x808D39C0;
+	setAnmTexSrt__12daWmIsland_cFv = 0x808D38D0;
+	setFogIdx__12daWmIsland_cFv = 0x808D3F30;
+	setAnmChr__12daWmIsland_cFv = 0x808D3E40;
+	calcAngle__12daWmIsland_cFv = 0x808D4470;
+
 	.text : {
 		FILL (0)
 
