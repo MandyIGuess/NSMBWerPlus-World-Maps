@@ -87,3 +87,4 @@ modules:
   # - processed/wm_point.yaml      # [UNFINISHED] Hacks related to points and nodes
   - processed/wm_sound.yaml      # Music and Sound related hacks
   - processed/wm_light.yaml      # Lighting related hacks
+  # - processed/wm_kinopio.yaml    # Disables the Toad cutscene after 1-3

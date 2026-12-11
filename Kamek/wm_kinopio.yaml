@@ -1,0 +1,17 @@
+---
+source_files: []
+hooks:
+  - name: NoKinopioSpawn
+    type: nop_insn
+    area_pal: [0x80903DB8, 0x80903DCC]
+
+  - name: NeverStartKinopioHelpDemo
+    type: patch
+    addr_pal: 0x800FCB04
+    data: '4E800020'
+
+  # Prevents the LETTER_WINDOW (Bowser Jr's letter) actor from being created
+  # This just saves some memory, so feel free to disable this if you need the actor
+  - name: RemoveLetterWindow
+    type: nop_insn
+    area_pal: [0x80927064, 0x80927074]

@@ -27,3 +27,4 @@ making the next route anim (or the course unlock) happen earlier than intended.
   * The last char can be 'a', 'b', 'c', or 'd', depending on the current sub-area
 * Dehardcoded the CLR, SRT, and PAT animations on the World Select islands.
 * Sprite 423 (the Toad Brick Block) will now be searched for when checking for valid Toad Rescue stages.
+* Support for removing the Toad cutscene after 1-3. Uncomment `wm_kinopio.yaml` to remove it.
